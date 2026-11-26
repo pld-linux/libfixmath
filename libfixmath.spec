@@ -2,13 +2,13 @@ Summary:	Q16.16 format fixed point operations in C
 Summary(pl.UTF-8):	Operacje na formacie stałoprzecinkowym Q16.16 w C
 Name:		libfixmath
 Version:	0
-%define	gitref	b987044c73dcaba496bb5bc86e69d134cd8790ec
-%define	snap	20230121
+%define	gitref	aa19cbf9142cc41344608bd2dec07fa12e35b55a
+%define	snap	20261119
 Release:	0.%{snap}.1
 License:	MIT
 Group:		Libraries
 Source0:	https://github.com/PetteriAimonen/libfixmath/archive/%{gitref}/%{name}-%{snap}.tar.gz
-# Source0-md5:	dbf2e2f22589c46a8c385b7738f49188
+# Source0-md5:	f862bd52ce2b7807d972fc9811e2ac68
 URL:		https://github.com/PetteriAimonen/libfixmath
 BuildRequires:	cmake >= 3.13
 BuildRequires:	gcc >= 6:4.7
